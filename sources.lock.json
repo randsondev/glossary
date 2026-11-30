@@ -41,8 +41,8 @@
     "mattpocock": {
       "repo": "https://github.com/mattpocock/skills.git",
       "ref": "main",
-      "commit": "abeeaf95660ba9e8b7c753eb38f441ca707a8823",
-      "committed": "2026-11-19",
+      "commit": "adadb05629fd2a12717e1db6b4aa698116b6c3c9",
+      "committed": "2026-11-30",
       "skills": {
         "ask-matt": {
           "path": "skills/engineering/ask-matt",
@@ -66,7 +66,7 @@
         },
         "setup-matt-pocock-skills": {
           "path": "skills/engineering/setup-matt-pocock-skills",
-          "sha256": "d1d1b40f71fcb294d27a1b00297d1d25bcff3bc1e8759794a4af906b243d8e31"
+          "sha256": "156c2792920835b56e8552357d4c2793172b8e92c985435b81d877f67302544d"
         },
         "tdd": {
           "path": "skills/engineering/tdd",
@@ -78,7 +78,7 @@
         },
         "to-tickets": {
           "path": "skills/engineering/to-tickets",
-          "sha256": "6eccfac132d92b949821d154679adc7f597bfc3e8c929f3c03786b92f91b961f"
+          "sha256": "3ebd42526b5975f9cd2faec3ec438e5a32f98dc44e70ba2b5390346cd82ed133"
         },
         "wayfinder": {
           "path": "skills/engineering/wayfinder",
@@ -102,7 +102,7 @@
         },
         "domain-modeling": {
           "path": "skills/engineering/domain-modeling",
-          "sha256": "18a9314d338b8135e4108d1d31d2fd57ad289cf8bf31d2acd6a6f3053ac22a38"
+          "sha256": "5c110cae3a8fd6782598af80b9b9348256958343f0e7eb692a476a21cd61e9d3"
         },
         "codebase-design": {
           "path": "skills/engineering/codebase-design",
@@ -157,8 +157,8 @@
     "awesome-copilot": {
       "repo": "https://github.com/github/awesome-copilot.git",
       "ref": "main",
-      "commit": "f10fdb8b2660ce85c98f220b2f1ca24653768a5c",
-      "committed": "2026-11-20",
+      "commit": "67a90f3aeaee0d2bb5c71bb6cc173ae1e648e1e3",
+      "committed": "2026-11-30",
       "skills": {
         "salesforce-apex-quality": {
           "path": "skills/salesforce-apex-quality",
@@ -176,13 +176,13 @@
     }
   },
   "aiMemory": {
-    "version": "v3.5.2",
+    "version": "v3.6.5",
     "assets": {
-      "macos-aarch64": "119d20edaf2b34234d49b0063a61af004973acd8fb58ea335da82c9d9f96825f",
-      "macos-x86_64": "da2f9ba1527ca6886a33e88ab7e9aae85b12c96681ceb885de673606f44ce1e0",
-      "linux-x86_64": "1aaf45b8bb651e0f24c066933c0e355cf65e6720b9f013a802b0ca0733cd538b",
-      "linux-aarch64": "e1131e11e4615e99b525172ecad0dbfe8ab094913a1b66c495cdff69c1f937a4",
-      "windows-x86_64": "396e2c6cf74f0b011481b1b7ecb4174897d31faa3f4a06608c30a64de407e365"
+      "macos-aarch64": "8323e2763ca07f9dcce287f1e24d3a90df6c9fcc0832628c0b43070afb21d491",
+      "macos-x86_64": "85709341c411ed281e3ed858695880f2eecf7fc4881718eb545d19109e6525e5",
+      "linux-x86_64": "d3659263beb0cfda35b3572a4f9bd5f9fbc362904e6530902c558064ed649a0f",
+      "linux-aarch64": "2b9d61ffdd3341cc58ce8e754f5a70ef530f99616ae3774b1efcaf38349b3605",
+      "windows-x86_64": "78f9d58683e288cba630db87e5cdcc96e75621e85153815ed55ad44841fc3e6b"
     }
   },
   "serena": {
